@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тест про сценарии в отношениях</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --fon:#1A100A; --karta:#241710; --kray:#3B2819;
+  --tekst:#F4EADC; --tusk:#B49A80; --tusk2:#8E7861;
+  --zoloto:#E0B070; --zoloto2:#F0D29A;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fon);color:var(--tekst);
+  font-family:Inter,-apple-system,system-ui,sans-serif;font-size:16px;line-height:1.65;
+  padding-block:56px;padding-left:18px;padding-right:18px;
+  background-image:radial-gradient(120% 60% at 50% -10%,rgba(224,176,112,.13),transparent 60%);
+  background-repeat:no-repeat;}
+.ob{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:44px}
+h1{font-family:Forum,Baskerville,Georgia,serif;font-weight:400;
+  font-size:clamp(32px,6vw,50px);line-height:1.1;margin:0;text-wrap:balance}
+.nadpis{font-size:11.5px;letter-spacing:.17em;text-transform:uppercase;color:var(--zoloto)}
+.lid{color:var(--tusk);font-size:17.5px;max-width:58ch;margin:0}
+header{display:flex;flex-direction:column;gap:14px}
+.dveri{display:grid;gap:16px}
+a.dver{display:flex;flex-direction:column;gap:7px;text-decoration:none;color:inherit;
+  background:var(--karta);border:1px solid var(--kray);border-radius:18px;padding:22px 24px;
+  transition:border-color .18s,transform .18s}
+a.dver:hover{border-color:rgba(224,176,112,.55);transform:translateY(-2px)}
+a.dver:focus-visible{outline:2px solid var(--zoloto);outline-offset:3px}
+.dver .im{font-family:Forum,Georgia,serif;font-size:25px;color:var(--zoloto2);line-height:1.15}
+.dver .ch{color:var(--tusk);font-size:15px}
+.dver .st{font-size:12.5px;color:var(--tusk2);margin-top:4px}
+.fakty{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.fakt{background:var(--karta);border:1px solid var(--kray);border-radius:13px;padding:14px 16px}
+.fakt .zn{font-family:Forum,Georgia,serif;font-size:27px;color:var(--zoloto2);line-height:1.1}
+.fakt .nm{font-size:13px;color:var(--tusk);margin-top:3px}
+h2{font-family:Forum,Baskerville,Georgia,serif;font-weight:400;
+  font-size:clamp(22px,3.6vw,29px);margin:0 0 10px;text-wrap:balance}
+section{display:flex;flex-direction:column;gap:14px}
+ul{margin:0;padding-left:20px;color:var(--tusk)}
+li{margin-bottom:7px}
+li b{color:var(--zoloto2);font-weight:600}
+.put{display:flex;flex-wrap:wrap;align-items:center;gap:9px;font-size:14.5px;color:var(--tusk);
+  background:var(--karta);border:1px solid var(--kray);border-radius:14px;padding:16px 18px}
+.put span.sh{color:var(--tekst)}
+.put span.st{color:var(--zoloto);font-size:13px}
+footer{border-top:1px solid var(--kray);padding-top:24px;color:var(--tusk2);font-size:14px}
+@media (max-width:420px){ .dver{padding:18px 18px} }
+</style>
+</head>
+<body>
+<div class="ob">
+
+<header>
+  <div class="nadpis">Клуб «ПРАЙМ» · воронка</div>
+  <h1>Какой сценарий ты повторяешь в отношениях</h1>
+  <p class="lid">Тест для холодного трафика: пятнадцать утверждений, пять сценариев,
+     подробный разбор в конце и переход на продающую страницу. Ниже — сам тест
+     и вся его начинка.</p>
+</header>
+
+<div class="dveri">
+  <a class="dver" href="test/">
+    <div class="im">Пройти тест →</div>
+    <div class="ch">Так его увидит женщина. Лучше открыть с телефона.</div>
+    <div class="st">Кнопка в конце упирается в заглушку — лендинга пока нет, и видно, какая метка улетела бы дальше.</div>
+  </a>
+  <a class="dver" href="nachinka/">
+    <div class="im">Вся начинка →</div>
+    <div class="ch">Все 15 утверждений с пометкой сценария, баллы, логика подсчёта и шесть результатов дословно.</div>
+    <div class="st">Внутренний документ. В самом тесте видно только то, что видит женщина.</div>
+  </a>
+</div>
+
+<section>
+  <h2>Коротко о тесте</h2>
+  <div class="fakty">
+    <div class="fakt"><div class="zn">15</div><div class="nm">утверждений</div></div>
+    <div class="fakt"><div class="zn">5</div><div class="nm">сценариев</div></div>
+    <div class="fakt"><div class="zn">4</div><div class="nm">варианта ответа</div></div>
+    <div class="fakt"><div class="zn">6</div><div class="nm">вариантов финала</div></div>
+  </div>
+  <ul>
+    <li><b>Хорошая девочка</b> — удобная, лишь бы никто не расстроился.</li>
+    <li><b>Спасательница</b> — любит через «я его вытащу».</li>
+    <li><b>Мамка</b> — тянет быт и решения за двоих.</li>
+    <li><b>Я сама</b> — не просит, потому что привыкла не рассчитывать.</li>
+    <li><b>Контролёрша</b> — держит всё в руках, чтобы не было больно.</li>
+  </ul>
+  <p style="margin:0;color:var(--tusk)">Шестой финал — для тех, у кого ни один сценарий
+     не набрал порог: разбор там другой, без диагноза.</p>
+</section>
+
+<section>
+  <h2>Где он стоит в воронке</h2>
+  <div class="put">
+    <span class="sh">холодный трафик</span><span class="st">→</span>
+    <span class="sh">тест</span><span class="st">→</span>
+    <span class="sh">продающая страница</span><span class="st">→</span>
+    <span class="sh">990 ₽/мес</span><span class="st">→</span>
+    <span class="sh">приложение</span>
+  </div>
+  <p style="margin:0;color:var(--tusk)">Второй вход в ту же точку — бесплатная практика
+     в боте. Сценарий, который выпал, уезжает дальше меткой: страница встречает женщину
+     тем же словом, которым закончился тест.</p>
+</section>
+
+<footer>
+  Страницы закрыты от поисковиков, но открываются по ссылке — кидай кому нужно.
+</footer>
+
+</div>
+</body>
+</html>
