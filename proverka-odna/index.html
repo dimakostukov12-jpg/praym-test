@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Почему я без отношений? Тест Димы Костюкова</title>
+<meta name="description" content="25 утверждений о тебе и мужчинах. В конце узнаешь, какой сценарий ты повторяешь.">
+<meta name="theme-color" content="#120E0B">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Практики Димы Костюкова">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://dimakostukov.com/test/odna/">
+<meta property="og:title" content="Почему я без отношений?">
+<meta property="og:description" content="Тест на 3 минуты. 25 утверждений о тебе и мужчинах, в конце узнаешь, какой сценарий ты повторяешь.">
+<meta property="og:image" content="https://dimakostukov.com/obshchee/og/test-odna-3.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Почему я без отношений? Тест Димы Костюкова">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+/* VOICE warm, direct, a man explaining men; the real quiz as she will see it on a phone
+   IDEA a Meduza-style super-test: one situation per screen that opens up after the tap
+   PICTURE the question card itself, then the result card as a postcard
+   COLOUR club brand: night ground #120E0B, cards #1E1813, ink #F5EFE6, gold #E2B86B, muted green for the right move
+   TYPE Georgia serif for questions and headings, system sans for answers
+   LAYOUT one 560px column, progress bar on top, sticky-free, big tap targets */
+:root{color-scheme:dark;--bg:#120E0B;--card:#1E1813;--card2:#2A221B;--ink:#F5EFE6;--mut:#B8AC9C;--gold:#E2B86B;--line:#3A3027;--ok:#8CC08A}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.wrap{max-width:560px;margin:0 auto;padding:18px max(5vw,16px) 48px}
+.note{font-size:13px;color:var(--mut);text-align:center;margin:0 0 14px}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden;margin:4px 0 18px}.bar i{display:block;height:100%;background:var(--gold);transition:width .3s}
+.cnt{color:var(--mut);font-size:14px;margin-bottom:8px;font-variant-numeric:tabular-nums}
+.card{background:var(--card);border-radius:20px;overflow:hidden}
+.head{padding:22px 20px 18px}
+.q{font:400 22px/1.32 Georgia,"Times New Roman",serif;margin:0;text-wrap:balance}
+.opt{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);color:var(--ink);font:inherit;padding:16px 20px;cursor:pointer;min-height:56px}
+.opt:hover:not([disabled]){background:var(--card2)}
+.opt[disabled]{cursor:default}
+.opt.dim{color:var(--mut)}
+.opt.pick{background:var(--card2);box-shadow:inset 4px 0 0 var(--gold);color:var(--ink)}
+.opt.right{box-shadow:inset 4px 0 0 var(--ok);color:var(--ink)}
+.opt.right .lab{display:block;color:var(--ok);font-size:13px;margin-top:4px}
+.opt.pick.right{box-shadow:inset 4px 0 0 var(--ok)}
+.lab{display:none}
+.dima{padding:16px 20px 20px;border-top:1px solid var(--line);background:#241c15;animation:in .35s ease}
+.dima b{color:var(--gold);font-weight:600}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.dima{animation:none}.bar i{transition:none}}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:16px;font-family:inherit;font-size:17px;font-weight:600;line-height:1.2;cursor:pointer;background:var(--gold);color:#1a130c;margin-top:16px}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--ink);font-weight:400}
+.btn:focus-visible,.opt:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.hero{padding:0 22px 26px;text-align:center}
+.ph{margin:0 -22px 18px;height:clamp(260px,72vw,340px);position:relative;overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;display:block}.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,var(--card) 100%)}
+.kick{color:var(--gold);font-size:14px;letter-spacing:.02em}
+.hero h1{font:600 clamp(30px,8vw,40px)/1.08 Georgia,serif;margin:10px 0 14px;text-wrap:balance}
+.hero p{color:var(--mut);margin:0 auto;max-width:34ch}
+.facts{display:flex;justify-content:center;gap:18px;color:var(--mut);font-size:14px;margin-top:18px;flex-wrap:wrap}
+.res{padding:26px 22px}
+.res .k{color:var(--gold);font-size:14px}
+.res h2{font:600 clamp(26px,7vw,32px)/1.15 Georgia,serif;margin:8px 0 6px;text-wrap:balance}
+.score{color:var(--mut);margin:0 0 18px}
+.res h3{font-size:15px;color:var(--gold);margin:18px 0 4px;font-weight:600}
+.res p{margin:0}
+.meter{display:grid;gap:8px;margin-top:6px}
+.mrow{display:grid;grid-template-columns:9.5em minmax(0,1fr) 2.2em;gap:10px;align-items:center;font-size:14px;color:var(--mut)}
+.mrow .tr{height:8px;background:var(--line);border-radius:6px;overflow:hidden}.mrow .tr i{display:block;height:100%;background:var(--gold)}
+.mrow.top{color:var(--ink)}
+.mrow span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.sign{margin-top:16px;font:italic 17px/1.3 Georgia,serif;color:var(--gold)}
+.side{margin:0 0 8px!important}.side b{color:var(--ink);font-weight:600}
+.video{margin-top:20px;aspect-ratio:9/12;max-height:340px;width:100%;border-radius:14px;background:repeating-linear-gradient(135deg,#241c15 0 14px,#2a221b 14px 28px);display:grid;place-items:center;color:var(--mut);text-align:center;padding:16px}
+.h2s{font-size:clamp(22px,6vw,26px)!important}
+.vid{position:relative;margin-top:16px;aspect-ratio:9/12;max-height:420px;width:100%;border-radius:14px;overflow:hidden;background:#000}
+.vid img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;opacity:.55;display:block}
+.play{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;border:0;background:var(--gold);color:#1a130c;font-size:28px;cursor:pointer;padding-left:6px}
+.vcap{position:absolute;left:14px;bottom:20px;font-size:14px;color:var(--ink)}
+.vid.real{aspect-ratio:9/16;max-height:78vh;width:auto;max-width:100%;margin-left:auto;margin-right:auto}
+.vid video{width:100%;height:100%;object-fit:cover;display:block}
+.snd{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);border:0;border-radius:999px;background:var(--gold);color:#1a130c;font-family:inherit;font-size:15px;font-weight:600;padding:10px 18px;cursor:pointer;white-space:nowrap}
+.vbar{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,255,255,.15)}.vbar i{display:block;height:100%;width:0;background:var(--gold)}
+.skip{background:none;border:0;color:var(--mut);font:inherit;font-size:13px;text-decoration:underline;margin-top:12px;cursor:pointer;padding:4px 0}
+.locked h2,.locked .ofl{opacity:.35}
+.lock{display:none;color:var(--mut);font-size:14px;margin-top:6px}.locked .lock{display:block}
+.ofl{margin:12px 0 0;padding-left:18px}.ofl li{margin-bottom:10px}.ofl b{color:var(--ink)}
+.btn[disabled]{opacity:.35;cursor:default}
+.btn.tg{text-align:center;text-decoration:none;box-sizing:border-box}
+.cf{margin-top:16px!important}
+[hidden]{display:none!important}
+.main{margin:14px 0 0!important}
+.price{font:600 20px/1.3 Georgia,serif;color:var(--gold);margin:6px 0 0!important}.locked .price,.locked .cf{opacity:.35}
+.sw{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;font-size:13px;color:var(--mut);align-items:center}.sw span{width:100%}
+.chip{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer}.chip.on{background:var(--gold);color:#1a130c;border-color:var(--gold)}
+.player{background:#2A221B;border-radius:22px;padding:14px;margin-top:16px}.cover{display:block;width:100%;aspect-ratio:1029/768;object-fit:cover;border-radius:14px}
+.pmeta{margin:12px 2px 10px}.pmeta b{display:block;font-size:18px}.pmeta span{font-size:13px;color:#9A8F82}
+.prog{height:5px;border-radius:9px;background:#F5EFE62e}.prog i{display:block;height:100%;width:27%;border-radius:9px;background:var(--gold)}
+.ptime{display:flex;justify-content:space-between;font-size:12px;color:#9A8F82;margin-top:6px}
+.pctl{display:flex;justify-content:center;align-items:center;gap:30px;margin-top:6px;font-size:14px;font-weight:700;color:#9A8F82}.pplay{width:52px;height:52px;border-radius:50%;background:var(--gold);display:grid;place-items:center}
+.tiles{display:grid;gap:10px;margin-top:14px}.tile{background:#2A221B;border-radius:14px;padding:12px 14px}.tile span{display:block;color:var(--gold);font-weight:600}.tile p{margin:2px 0 0!important;color:var(--mut);font-size:15px}
+.revs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:8px -22px 0;padding:0 22px 6px}.rev{flex:0 0 82%;scroll-snap-align:start;background:#2A221B;border-radius:16px;padding:14px}.rev p{margin:0!important;font-size:15px}.who{color:var(--mut);font-size:13px;margin-top:8px}
+.swipe{color:var(--mut);font-size:13px;text-align:right;margin:4px 0 0!important}
+.pairs{display:grid;gap:8px;margin-top:14px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:2px;border-radius:14px;overflow:hidden;font-size:14.5px;line-height:1.35}.pair>div{padding:10px 12px}.now{background:#2A221B;color:var(--mut)}.aft{background:#3a2e1f;color:var(--ink)}.pair span{display:block;font-size:12px;color:var(--gold);margin-bottom:3px}
+.sign2{font:italic 17px/1.35 Georgia,serif;color:var(--gold);margin:16px 0 0!important}
+.lesg{display:grid;gap:10px;margin-top:8px}.les{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;background:#2A221B;border-radius:14px;padding:10px;align-items:center}.les img{width:104px;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}.les b{display:block;font-size:15.5px;line-height:1.25}.les span{display:block;color:var(--gold);font-size:12.5px;margin-top:2px}.les p{margin:3px 0 0!important;color:var(--mut);font-size:14px;line-height:1.35}
+.scale{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-top:1px solid var(--line)}.scale .opt{border:0;background:var(--card);text-align:center;padding:18px 8px}.scale .opt.pick{background:var(--card2);box-shadow:inset 0 -3px 0 var(--gold)}
+.pnote{color:var(--gold);font:italic 16px/1.4 Georgia,serif;margin:0 0 12px;animation:in .35s ease}
+.rx{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start}.rx img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 25%}.rx p{margin:0}
+.qr{color:var(--gold)!important}
+.slab{color:var(--gold);font-size:13px;letter-spacing:.02em;margin:26px 0 8px;padding-top:14px;border-top:1px dashed var(--line)}
+.tag{font-size:13px;color:var(--mut);margin:8px 0 0}.ev{margin:6px 0 0!important;color:var(--ink);font-size:15px}
+.ql{margin-top:12px}.qi{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:8px;padding:9px 0;border-top:1px solid var(--line);align-items:start}.qn{color:var(--mut);font-size:13px;padding-top:2px}.qs{margin:0!important;font-size:14.5px;line-height:1.35}.qo{margin:3px 0 0!important;font-size:12px;color:var(--mut)}.qt{font-size:11.5px;color:var(--gold);text-align:right;max-width:76px;line-height:1.25;padding-top:2px}
+.start{background:#2A221B;border-radius:14px;padding:14px;margin-top:14px;box-shadow:inset 3px 0 0 var(--gold)}.start span{color:var(--mut);font-size:13px}.start b{display:block;font:600 20px/1.3 Georgia,serif;color:var(--gold)}.start p{margin:4px 0 0!important;font-size:15px}
+.myths{display:grid;gap:8px;margin-top:10px}.myths>div{background:#2A221B;border-radius:12px;padding:10px 12px}.myths s{text-decoration-color:rgba(226,184,107,.6);font-weight:600}.myths p{margin:2px 0 0!important;color:var(--mut);font-size:14.5px}
+.its{display:grid;gap:8px;margin-top:12px}.it{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;background:#2A221B;border-radius:14px;padding:12px}.ic{font-style:normal;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#1a130c;display:grid;place-items:center;font-size:14px}.it b{display:block;font-size:16px;line-height:1.25}.it span{display:block;color:var(--gold);font-size:12.5px;margin-top:2px}.it p{margin:3px 0 0!important;color:var(--mut);font-size:14.5px}
+.muted{color:var(--mut);font-size:14px;margin-top:6px!important}
+.fq{border-top:1px solid var(--line);padding:10px 0}.fq summary{cursor:pointer;font-weight:600}.fq p{margin:6px 0 0!important;color:var(--mut)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.two>div{background:#2A221B;border-radius:14px;padding:12px;font-size:14.5px}.two .on{box-shadow:inset 0 0 0 1px var(--gold)}.two p{margin:4px 0 0!important;color:var(--mut)}
+#ap,#apbar{color-scheme:dark;--bg:#120E0B;--c1:#1E1813;--c2:#221A13;--c3:#2A221B;--ink:#F5EFE6;--ink2:#D9CFC2;--mut:#9A8F82;--gold:#E2B86B;--sep:rgba(245,239,230,.14);--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px)}
+#ap *,#apbar *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+#ap{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;font-size:17px;line-height:1.41;-webkit-font-smoothing:antialiased;overflow-x:clip}
+#ap button,#apbar button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#ap a,#apbar a{-webkit-tap-highlight-color:transparent}
+#ap{max-width:520px;margin:0 auto;min-height:100vh;position:relative}
+#ap .nav,#apbar .nav{position:sticky;top:0;z-index:20;height:calc(44px + var(--sat));padding:var(--sat) 8px 0;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;background:rgba(18,14,11,.72);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%)}
+#ap .bk,#apbar .bk{display:flex;align-items:center;gap:6px;color:var(--gold);font-size:17px;min-height:44px;padding:0 8px;justify-self:start}
+#ap .bk:active,#apbar .bk:active{opacity:.5}
+#ap .nt,#apbar .nt{font-size:17px;line-height:22px;font-weight:600;font-variant-numeric:tabular-nums}
+#ap .pbar,#apbar .pbar{height:4px;border-radius:2px;background:var(--c3);margin:4px 16px 0}
+#ap .pbar i,#apbar .pbar i{display:block;height:100%;border-radius:2px;background:var(--gold);transition:width .3s ease}
+#ap .pad,#apbar .pad{padding:0 16px}
+#ap .page,#apbar .page{padding-bottom:calc(112px + var(--sab))}
+#ap .ov,#apbar .ov{font-size:13px;line-height:18px;font-weight:600;color:var(--gold);margin-bottom:4px}
+#ap .lt,#apbar .lt{font-size:34px;line-height:41px;font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
+#ap .t1,#apbar .t1{font-size:28px;line-height:34px;font-weight:700;letter-spacing:-.015em;margin-bottom:8px}
+#ap .t2,#apbar .t2{font-size:22px;line-height:28px;font-weight:700;letter-spacing:-.01em}
+#ap .t3,#apbar .t3{font-size:22px;line-height:28px;font-weight:700;letter-spacing:-.01em;margin:32px 0 12px}
+#ap .qt,#apbar .qt{font-size:22px;line-height:28px;font-weight:600;letter-spacing:-.01em;margin:24px 0 24px}
+#ap .body,#apbar .body{font-size:17px;line-height:24px;color:var(--ink2)}
+#ap .body+.body,#apbar .body+.body{margin-top:16px}
+#ap .meta,#apbar .meta{font-size:15px;line-height:20px;color:var(--mut)}
+#ap .foot,#apbar .foot{font-size:13px;line-height:18px;color:var(--mut);margin-top:8px;padding:0 16px}
+#ap .foot.c,#apbar .foot.c{text-align:center}
+#ap .hero,#apbar .hero{position:relative;height:min(58vh,480px);overflow:hidden}
+#ap .hero img,#apbar .hero img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+#ap .hero::after,#apbar .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,14,11,0) 45%,#120E0B 100%)}
+#ap .wtxt,#apbar .wtxt{position:relative;margin-top:-48px}
+#ap .facts,#apbar .facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:24px}
+#ap .facts.f3,#apbar .facts.f3{grid-template-columns:1fr 1fr 1fr}
+#ap .facts div,#apbar .facts div{background:var(--c1);border-radius:12px;padding:12px 16px}
+#ap .facts.f3 div,#apbar .facts.f3 div{padding:12px}
+#ap .facts b,#apbar .facts b{display:block;font-size:20px;line-height:25px;font-weight:600}
+#ap .facts span,#apbar .facts span{font-size:13px;line-height:18px;color:var(--mut)}
+#ap .dev,#apbar .dev{display:block;width:100%;text-align:center;font-size:13px;line-height:18px;color:var(--mut);padding:12px 16px;min-height:44px}
+#ap .gh,#apbar .gh{font-size:13px;line-height:18px;color:var(--mut);padding:0 16px;margin:24px 0 8px}
+#ap .gh:first-child,#apbar .gh:first-child{margin-top:0}
+#ap .grp,#apbar .grp{background:var(--c1);border-radius:12px;overflow:hidden}
+#ap .row,#apbar .row{width:100%;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px;font-size:17px;line-height:22px;text-align:left;position:relative}
+#ap .row+.row::before,#apbar .row+.row::before{content:"";position:absolute;top:0;left:16px;right:0;height:.5px;background:var(--sep)}
+#ap button.row:active,#apbar button.row:active{background:var(--c3)}
+#ap .row.on,#apbar .row.on{color:var(--gold)}
+#ap .row.tall,#apbar .row.tall{padding:12px 16px;align-items:flex-start;display:block}
+#ap .row.tall b,#apbar .row.tall b,#ap .row.it b,#apbar .row.it b{display:block;font-size:17px;line-height:22px;font-weight:600}
+#ap .row.tall span,#apbar .row.tall span,#ap .row.it span,#apbar .row.it span{display:block;font-size:15px;line-height:20px;color:var(--mut);margin-top:2px}
+#ap .row.it,#apbar .row.it{padding:8px 16px;justify-content:flex-start}
+#ap .row.it img,#apbar .row.it img{width:72px;height:54px;border-radius:8px;object-fit:cover;flex:0 0 auto}
+#ap .row.it+.row.it::before,#apbar .row.it+.row.it::before{left:100px}
+#ap .callout,#apbar .callout{display:flex;gap:12px;background:var(--c2);border-radius:12px;padding:12px 16px;margin-top:16px}
+#ap .callout .ci,#apbar .callout .ci{color:var(--gold);font-size:17px;line-height:22px}
+#ap .callout p,#apbar .callout p{font-size:15px;line-height:20px;color:var(--ink2)}
+#ap .msg,#apbar .msg{display:flex;gap:8px;align-items:flex-end;margin-top:24px;animation:in .35s ease both}
+#ap .msg img,#apbar .msg img{width:32px;height:32px;border-radius:50%;object-fit:cover;object-position:50% 15%;flex:0 0 auto}
+#ap .mn,#apbar .mn{font-size:12px;line-height:16px;color:var(--mut);margin:0 0 4px 12px}
+#ap .bub,#apbar .bub{background:var(--c3);border-radius:18px 18px 18px 6px;padding:10px 14px;font-size:17px;line-height:22px}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#ap .pill,#apbar .pill{display:inline-block;font-size:15px;line-height:20px;font-weight:600;color:var(--gold);background:rgba(226,184,107,.14);border-radius:999px;padding:6px 12px;margin-bottom:16px}
+#ap .glass,#apbar .glass{position:fixed;left:0;right:0;bottom:0;z-index:25;padding:12px 16px calc(12px + max(var(--sab),12px));background:rgba(18,14,11,.72);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border-top:.5px solid rgba(245,239,230,.10)}
+#ap .glass>*,#apbar .glass>*{max-width:488px;margin:0 auto}
+#ap .btn,#apbar .btn{display:flex;align-items:center;justify-content:center;height:50px;border-radius:14px;background:var(--gold);color:#120E0B;font-size:17px;font-weight:600;text-decoration:none;width:100%;transition:transform .1s ease-out}
+#ap .btn:active,#apbar .btn:active{transform:scale(.97)}
+#ap .btn.sm,#apbar .btn.sm{width:auto;padding:0 28px;height:44px;border-radius:999px}
+#ap .buy,#apbar .buy{display:flex;align-items:center;justify-content:space-between;gap:16px}
+#ap .buy b,#apbar .buy b{display:block;font-size:20px;line-height:25px;font-weight:700}
+#ap .buy span,#apbar .buy span{font-size:13px;line-height:18px;color:var(--mut)}
+#ap .vid,#apbar .vid{position:relative;margin-top:16px;aspect-ratio:9/10.5;border-radius:16px;overflow:hidden;background:#000}
+#ap .vid img,#apbar .vid img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;opacity:.7;display:block}
+#ap .pl,#apbar .pl{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;padding-left:4px}
+#ap .pl:active,#apbar .pl:active{transform:scale(.95)}
+#ap .vt,#apbar .vt{position:absolute;left:12px;right:12px;bottom:12px;display:flex;flex-wrap:wrap;justify-content:space-between;font-size:12px;line-height:16px;font-variant-numeric:tabular-nums}
+#ap .vb,#apbar .vb{flex:0 0 100%;height:4px;border-radius:2px;background:rgba(245,239,230,.3);margin-bottom:6px;overflow:hidden}
+#ap .vb i,#apbar .vb i{display:block;width:0;height:100%;background:var(--ink)}
+#ap .app,#apbar .app{display:flex;gap:16px;align-items:center;margin-top:4px}
+#ap .app img,#apbar .app img{width:112px;height:112px;border-radius:24px;object-fit:cover;flex:0 0 auto}
+#ap .stats,#apbar .stats{display:flex;margin-top:24px;border-top:.5px solid var(--sep);border-bottom:.5px solid var(--sep);padding:12px 0}
+#ap .stats div,#apbar .stats div{flex:1;text-align:center;display:flex;flex-direction:column;gap:2px}
+#ap .stats div+div,#apbar .stats div+div{border-left:.5px solid var(--sep)}
+#ap .stats span,#apbar .stats span{font-size:12px;line-height:16px;color:var(--mut)}
+#ap .stats b,#apbar .stats b{font-size:20px;line-height:25px;font-weight:700;color:var(--ink2)}
+#ap .cover,#apbar .cover{border-radius:16px;overflow:hidden;aspect-ratio:4/3;margin-top:24px}
+#ap .cover img,#apbar .cover img{width:100%;height:100%;object-fit:cover;display:block}
+#ap .dph,#apbar .dph{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:16px;margin-bottom:16px}
+#ap .rvs,#apbar .rvs{display:flex;flex-direction:column;gap:8px}
+#ap .rv,#apbar .rv{background:var(--c1);border-radius:12px;padding:12px 16px}
+#ap .rv p,#apbar .rv p{font-size:15px;line-height:20px;color:var(--ink2);margin-bottom:8px}
+#ap .rv span,#apbar .rv span{font-size:13px;line-height:18px;color:var(--mut)}
+#ap .note2,#apbar .note2{font-size:17px;line-height:24px;font-weight:600;text-align:center;margin:32px 8px 8px}
+#ap .chips,#apbar .chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+#ap .chip,#apbar .chip{font-size:15px;line-height:20px;border-radius:999px;padding:8px 14px;background:var(--c1);min-height:36px}
+#ap .chip.on,#apbar .chip.on{background:var(--gold);color:#120E0B;font-weight:600}
+#ap .ql .row.tall p,#apbar .ql .row.tall p{font-size:13px;line-height:18px;color:var(--mut);margin-top:4px}
+@media (prefers-reduced-motion:reduce){#ap *,#apbar *{animation:none!important;transition:none!important}}
+#ap{max-width:520px;margin:0 auto;min-height:100vh;position:relative;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;font-size:17px;line-height:1.41;color:#F5EFE6}
+#ap .row{background:none;border:0;color:inherit}
+#ap .player{background:#2A221B;border-radius:28px;padding:18px;margin-top:24px}
+#ap .pcov{display:block;width:100%;aspect-ratio:1029/768;object-fit:cover;border-radius:18px}
+#ap .pmeta{margin:16px 2px 14px}#ap .pmeta b{display:block;font-size:19px;line-height:24px;font-weight:700}#ap .pmeta span{font-size:14px;line-height:20px;color:#9A8F82}
+#ap .prog{height:5px;border-radius:9px;background:rgba(245,239,230,.18)}#ap .prog i{display:block;height:100%;width:27%;border-radius:9px;background:#E2B86B}
+#ap .ptime{display:flex;justify-content:space-between;font-size:13px;color:#9A8F82;margin-top:6px;font-variant-numeric:tabular-nums}
+#ap .pctl{display:flex;justify-content:center;align-items:center;gap:34px;margin-top:8px;font-size:14px;font-weight:700;color:#9A8F82}
+#ap .pplay{width:64px;height:64px;border-radius:50%;background:#E2B86B;display:grid;place-items:center}#ap .pplay svg{margin-left:4px}
+#ap .pcap{text-align:center;color:#C9BDAD;font-size:15px;line-height:21px;max-width:32ch;margin:16px auto 0}#ap .pcap b{color:#F5EFE6}
+</style></head><body>
+<div class="wrap">
+<p class="note">Прототип для проверки: тексты и порядок вопросов черновые.</p>
+<div id="app"></div>
+</div>
+<div id="ap" hidden></div><div id="apbar"></div>
+<script>
+{
+const Q=[{"s": "Когда мужчина, который мне нравится, долго не отвечает, я захожу посмотреть, был ли он в сети.", "t": "Б", "k": "f", "r": "Тревожка так и работает: тянет проверить его ещё раз. Мы, мужчины, это чувствуем сразу, и интерес у нас от этого падает."}, {"s": "Мне проще сделать самой, чем просить мужчину о помощи.", "t": "А", "k": "a"}, {"s": "Когда мужчина делает для меня что-то приятное, я сразу думаю, чем его отблагодарить.", "t": "В", "k": "f"}, {"s": "Когда мужчина проявляет ко мне интерес, я не сразу ему верю.", "t": "Г", "k": "f", "r": "Это понятно, если тебе уже делали больно. Только нормальные мужчины чувствуют этот холод и проходят мимо."}, {"s": "Я верю, что жизнь сама приведёт ко мне моего человека.", "t": "Д", "k": "a"}, {"s": "Мне говорят, что я сильная и самостоятельная.", "t": "А", "k": "f"}, {"s": "Когда я в кого-то влюбляюсь, все мысли крутятся только вокруг него.", "t": "Б", "k": "f"}, {"s": "Если мужчина предлагает помочь, я чаще отказываюсь, чтобы он не думал, что я без него не справлюсь.", "t": "А", "k": "f", "r": "Нам, мужчинам, нравится о тебе заботиться, так мы и привязываемся. Когда ты отказываешься, ты забираешь у него эту возможность."}, {"s": "Если мужчина обиделся, я извиняюсь первой, даже когда не считаю себя виноватой.", "t": "В", "k": "f"}, {"s": "Если после свидания он пропал, я говорю себе, что они все так делают.", "t": "Г", "k": "f", "r": "Чаще всего вы просто не совпали, и это абсолютно нормальная история. Тебе ведь тоже нравится далеко не каждый мужчина."}, {"s": "Если мужчина не ответил на моё сообщение, я пишу ему ещё раз.", "t": "Б", "k": "f"}, {"s": "По-настоящему яркая жизнь начнётся у меня, когда появится мужчина.", "t": "Д", "k": "a"}, {"s": "После переписки с мужчиной я перечитываю, что написала, и думаю, не сказала ли лишнего.", "t": "Б", "k": "f"}, {"s": "Когда мужчина долго не решается, я сама назначаю встречу.", "t": "А", "k": "f"}, {"s": "Когда меня что-то задевало в поведении мужчины, я молчала, чтобы не портить хороший момент.", "t": "В", "k": "e", "r": "Такие моменты потом никуда не деваются, просто ты привыкаешь их не замечать. Мы, мужчины, больше всего ценим женщину, которая спокойно говорит, что чувствует."}, {"s": "В выходные я чаще остаюсь дома, чем иду туда, где можно с кем-то познакомиться.", "t": "Д", "k": "f"}, {"s": "Меня больше цепляют мужчины, которые немного закрыты и раскрываются не сразу, а те, кто сразу проявляет интерес, уходят на второй план.", "t": "Г", "k": "a"}, {"s": "Я почти не хожу на свидания, потому что подходящих мужчин сейчас мало.", "t": "Д", "k": "a"}, {"s": "Если он стал писать реже, я сразу думаю, что у него появилась другая.", "t": "Б", "k": "f"}, {"s": "Мне спокойнее, когда я сама решаю, куда мы идём и что делаем.", "t": "А", "k": "a"}, {"s": "Я соглашалась на то, чего не хотела, лишь бы мужчина не ушёл.", "t": "В", "k": "e"}, {"s": "Я подстраиваю свои планы под мужчину, даже когда мне самой хочется другого.", "t": "В", "k": "f"}, {"s": "После того как мне сделали больно в прошлых отношениях, мне сложно раскрываться, и я держу мужчин на расстоянии.", "t": "Г", "k": "a"}, {"s": "Мужчине бывает нужно время, чтобы понять, готов ли он к отношениям, и я готова подождать.", "t": "Д", "k": "a", "r": "Перевожу с мужского: влюблённый мужчина всегда готов к отношениям. Если он сомневается, это почти всегда значит «не с тобой»."}, {"s": "Я уходила из отношений первой, как только становилось слишком близко.", "t": "Г", "k": "e"}];
+const T={"А": ["Я всё могу сама. И даже больше", "Держусь сама", "Ты привыкла справляться со всем сама, и в жизни это правда помогает. Но с мужчиной ты продолжаешь тянуть всё сама и ничего у него не просишь.", "Поэтому рядом с тобой оказывается тот, у кого вечные сложности с деньгами, кто сам не знает, чего хочет, и кого постоянно надо мотивировать. Такого мужчину будто нужно доращивать. Отношения ты тоже ведёшь сама, потому что иначе они стоят на месте.", "А хочется тебе совсем другого: оказаться в сильных понятных мужских руках, где можно наконец расслабиться и побыть женщиной.", "Вот только пока такого мужчину ты будешь блокировать. Он покажется тебе неинтересным и неперспективным, рядом с ним будет скучно, и возбуждать он тебя не станет. Вся загвоздка в том, что именно такой мужчина тебе и нужен.", "Это и есть твой сценарий. Со следующим мужчиной он повторится заново: ты снова возьмёшь всё на себя, а он снова не станет стараться. Чтобы рядом оказался тот, в чьих руках можно расслабиться, сценарий нужно сменить. Как это делается, смотри в видео ниже."], "Б": ["Я спокойна. Просто проверяю телефон каждые пять минут", "Тревожная", "Когда мужчина тебе нравится, мысли о нём крутятся по кругу, и тебе всё время тревожно, ответит он или нет. Постепенно он становится для тебя целым миром. Мужчина это сразу чувствует, и ему делается с тобой неинтересно.", "Тревога начинается с одной мысли, например «а вдруг он отменит свидание». Мозг не отличает такую мысль от настоящей угрозы, и тело включается так, будто что-то правда случилось. Поэтому уговорить себя не проверять телефон почти невозможно.", "Дальше идут решения, принятые в тревоге, и они почти всегда оказываются неправильными. Бывает и так: в самом начале ты очень сильно нравилась мужчине, а потом своей тревожностью сама всё и разрушила.", "А так хочется наконец почувствовать себя рядом с мужчиной спокойно и надёжно, знать, что он никуда не денется, и жить свой день, пока он занят своим.", "Это и есть твой сценарий, и он включается с каждым, кто тебе по-настоящему нравится. Чтобы рядом с мужчиной стало спокойно, сценарий нужно сменить. Ты сама увидишь, как иначе мужчины начнут к тебе проявляться, когда поменяется твоё поведение. Как это сделать, смотри в видео ниже."], "В": ["Я буду очень хорошей, и тогда меня полюбят", "Заслуживаю любовь", "Тебе кажется, что любовь надо заработать, поэтому ты стараешься быть хорошей и удобной. И с удивлением замечаешь за собой, что подстраиваешься даже там, где никто тебя об этом не просил.", "Но любовь так не работает. Никаких монеток любви, которые можно накопить и обменять, не существует. Мы, мужчины, любим хороших женщин, но только тех, у кого есть границы и чувство собственного достоинства.", "Я знаю, как ты сама от этого устала. Кажется: ну что ещё этим мужикам надо? Я и красивая, и умная, и хорошая, а всё равно постоянно что-то не то.", "Дело как раз в этом сценарии. Он включается неосознанно: ты просаживаешься в своих границах и подстраиваешься в тех ситуациях, где этого делать нельзя. И в этот момент всё остальное, и красота, и ум, теряет свою ценность.", "Это и есть твой сценарий, и с новым мужчиной он начнётся сначала. Чтобы твоя ценность вернулась, сценарий нужно сменить. Как это делается, смотри в видео ниже."], "Г": ["Мне никто не нужен. Особенно после того случая", "Закрытая", "После того как тебе было больно, ты стала заранее ждать от мужчин подвоха и держать их на расстоянии. Нормальные мужчины чувствуют этот холод и проходят мимо, а к женщине с холодным лицом и обидой внутри, как правило, тянутся нарциссы.", "Так психика пытается тебя защитить: если не подпускать мужчину близко, больно уже не будет. Поэтому тебя тянет к тем, кто сам держит дистанцию, а спокойный и надёжный мужчина кажется скучным. С ним пришлось бы открыться по-настоящему, а это пока страшно.", "И дальше всё идёт по кругу. Рядом с таким мужчиной твой холод понемногу отступает, ты расслабляешься и начинаешь открываться. Ровно в этот момент ты становишься ему неинтересна. Круг замыкается: ты убеждаешься, что была права с самого начала, и закрываешься ещё сильнее.", "Я знаю, как ты от этого устала и как хочется уже другого: выбирать мужчин, рядом с которыми можно не защищаться.", "Это и есть твой сценарий, и он сам себя укрепляет: с каждым разом ты всё увереннее, что открываться опасно. Чтобы начать выбирать мужчин другого типа, сценарий нужно сменить. Посмотри видео, там я рассказываю, что для этого сделать."], "Д": ["Начну жить, когда появится мужчина", "Жизнь на паузе", "Ты ждёшь, что всё сложится само, и пока откладываешь свою жизнь на потом. Бояться стоит скорее скучной жизни, чем одиночества. Мужчину цепляет женщина, у которой уже есть свои дела, друзья и планы.", "Внутри ты как будто ждёшь, что тебя выберут, и только тогда почувствуешь себя полноценной. Получается, ты ищешь снаружи то, что должно быть у тебя внутри. Чем дольше ты ждёшь, тем сильнее страх остаться одной и тем проще согласиться на мужчину, который хоть чем-то похож на нужного."], "З": ["Я в порядке. Просто ещё не встретила своего", "Без сценария", "Ты почти ни в чём не узнала себя, а значит, рядом с мужчиной ты остаёшься собой. Если отношений у тебя всё равно нет, скорее всего, дело в том, где и с кем ты знакомишься, и это легко поправить.", "Знакомства работают как навык: чем больше мужчин ты встречаешь, тем выше шанс встретить своего. На первом этапе цель в том, чтобы напрактиковаться, поэтому к свиданиям можно относиться легче."]};
+const SIDE={"А": "ты по привычке тянешь всё сама и ничего не просишь у мужчины, поэтому ему рядом с тобой незачем стараться.", "Б": "когда мужчина нравится, мысли о нём крутятся по кругу, и рядом с ним ты становишься напряжённой.", "В": "иногда ты стараешься быть удобной, чтобы тебя за это полюбили, но любовь так не зарабатывается.", "Г": "иногда тебя тянет к недоступным мужчинам, потому что с ними можно не сближаться по-настоящему и не быть уязвимой, и тогда тебя никто не ранит.", "Д": "иногда ты откладываешь свою жизнь до появления мужчины, хотя его цепляет как раз женщина, у которой своя жизнь уже есть."};
+const ORDER_T=["А","Б","В","Г","Д"];
+const PR={"А": {"t": "Магия притяжения", "min": "32", "cov": "img/praktika-magiya-prityazheniya.webp", "h1": "Включи в себе притяжение", "when": "слушать вечером", "lead": "32 минуты медитации с моим голосом, и в тебе включается притяжение, на которое серьёзные мужчины сразу откликаются. В подарок 30 дней в моём клубе: практики и уроки под твой сценарий.", "note": "Девчата, вы не для того родились, чтобы годами ждать своего человека.", "rv": [["Помните, я писала про классного мужчину? Он всегда забирает меня от дома на машине и привозит обратно. Открывает любую дверь, держит зонт над моей головой, дарит цветы и подарки. В день рождения в самый час пик полтора часа ехал за мной на работу. Я в восторге от себя и своих изменений.", "Ирина"], ["Во время практик в мою жизнь пришёл мужчина. Я не собиралась в отношения, шла для себя. Но всё пошло не по плану. Месяц мы общались онлайн, а как только смог, он приехал в мой город, чтобы видеться со мной. И видно, как он действительно кайфует и светится.", "Ольга"], ["В группе я две недели, делаю медитации ежедневно. Состояние стало меняться, начала ходить на свидания. Появился мужчина, который ежедневно отправляет букеты с записками. Такого никогда не было! Девушки спрашивают: что в тебе поменялось? Ты другая!", "Сюзанна"]], "ex": {"А": [["Родительский узел", "Медитация", "38 мин", "img/cov/och-1.webp"], ["Влюбление и формирование чувств", "Урок", "1 ч 51 мин", "img/urok-vlyublenie-chuvstva.webp"], ["Тонкости свиданий", "Урок", "1 ч 27 мин", "img/urok-tonkosti-svidaniy.webp"]]}}, "Б": {"t": "Возврат силы", "min": "29", "cov": "img/praktika-vozvrat-sily.webp", "h1": "Верни себе свою силу", "when": "слушать перед сном", "lead": "29 минут медитации с моим голосом, и к тебе возвращаются силы и желание жить своей жизнью. В подарок 30 дней в моём клубе: практики и уроки под твой сценарий.", "note": "Девчата, вы не для того родились, чтобы годами жить вполсилы.", "rv": [["Переживаю тяжёлое расставание, полтора месяца каждый день была в слезах и тоске. Я человек очень логичный. В первый день я прорыдала почти все 30 минут. А на следующее утро впервые проснулась с желанием к этому дню, с желанием встать, а не лечь обратно.", "Анна"], ["Я обычно довольно равнодушна к любым практикам. А тут меня просто разнесло. После практики была вселенская благодарность. Я делала похожую практику у другого психолога, но там было 0 эмоций, 0 результата.", "Мари"], ["В группе я две недели, делаю медитации ежедневно. Состояние стало меняться, начала ходить на свидания. Появился мужчина, который ежедневно отправляет букеты с записками. Такого никогда не было! Девушки спрашивают: что в тебе поменялось? Ты другая!", "Сюзанна"]], "ex": {"Б": [["Диалог с душой", "Медитация", "11 мин", "img/cov/em-1.webp"], ["Интерес, игнор и знаки", "Урок", "14 мин", "img/cov/zdr-4.webp"], ["Мир сошёл с ума, а не ты", "Урок", "20 мин", "img/cov/och-3.webp"]]}}, "В": {"t": "Возврат силы", "min": "29", "cov": "img/praktika-vozvrat-sily.webp", "h1": "Верни себе свою силу", "when": "слушать перед сном", "lead": "29 минут медитации с моим голосом, и к тебе возвращаются силы и желание жить своей жизнью. В подарок 30 дней в моём клубе: практики и уроки под твой сценарий.", "note": "Девчата, вы не для того родились, чтобы годами жить вполсилы.", "rv": [["Переживаю тяжёлое расставание, полтора месяца каждый день была в слезах и тоске. Я человек очень логичный. В первый день я прорыдала почти все 30 минут. А на следующее утро впервые проснулась с желанием к этому дню, с желанием встать, а не лечь обратно.", "Анна"], ["Я обычно довольно равнодушна к любым практикам. А тут меня просто разнесло. После практики была вселенская благодарность. Я делала похожую практику у другого психолога, но там было 0 эмоций, 0 результата.", "Мари"], ["В группе я две недели, делаю медитации ежедневно. Состояние стало меняться, начала ходить на свидания. Появился мужчина, который ежедневно отправляет букеты с записками. Такого никогда не было! Девушки спрашивают: что в тебе поменялось? Ты другая!", "Сюзанна"]], "ex": {"В": [["Родительский узел", "Медитация", "38 мин", "img/cov/och-1.webp"], ["Влюбление и формирование чувств", "Урок", "1 ч 51 мин", "img/urok-vlyublenie-chuvstva.webp"], ["Типы мужчин", "Урок", "39 мин", "img/cov/zdr-2.webp"]]}}, "Г": {"t": "Возврат силы", "min": "29", "cov": "img/praktika-vozvrat-sily.webp", "h1": "Верни себе свою силу", "when": "слушать перед сном", "lead": "29 минут медитации с моим голосом, и к тебе возвращаются силы и желание жить своей жизнью. В подарок 30 дней в моём клубе: практики и уроки под твой сценарий.", "note": "Девчата, вы не для того родились, чтобы годами жить вполсилы.", "rv": [["Переживаю тяжёлое расставание, полтора месяца каждый день была в слезах и тоске. Я человек очень логичный. В первый день я прорыдала почти все 30 минут. А на следующее утро впервые проснулась с желанием к этому дню, с желанием встать, а не лечь обратно.", "Анна"], ["Я обычно довольно равнодушна к любым практикам. А тут меня просто разнесло. После практики была вселенская благодарность. Я делала похожую практику у другого психолога, но там было 0 эмоций, 0 результата.", "Мари"], ["В группе я две недели, делаю медитации ежедневно. Состояние стало меняться, начала ходить на свидания. Появился мужчина, который ежедневно отправляет букеты с записками. Такого никогда не было! Девушки спрашивают: что в тебе поменялось? Ты другая!", "Сюзанна"]], "ex": {"Г": [["Я отпускаю", "Медитация", "11 мин", "img/cov/em-2.webp"], ["Типы мужчин", "Урок", "39 мин", "img/cov/zdr-2.webp"], ["Мастерство знакомств", "Урок", "1 ч 55 мин", "img/urok-masterstvo-znakomstv.webp"]]}}, "Д": {"t": "Возврат силы", "min": "29", "cov": "img/praktika-vozvrat-sily.webp", "h1": "Верни себе свою силу", "when": "слушать перед сном", "lead": "29 минут медитации с моим голосом, и к тебе возвращаются силы и желание жить своей жизнью. В подарок 30 дней в моём клубе: практики и уроки под твой сценарий.", "note": "Девчата, вы не для того родились, чтобы годами жить вполсилы.", "rv": [["Переживаю тяжёлое расставание, полтора месяца каждый день была в слезах и тоске. Я человек очень логичный. В первый день я прорыдала почти все 30 минут. А на следующее утро впервые проснулась с желанием к этому дню, с желанием встать, а не лечь обратно.", "Анна"], ["Я обычно довольно равнодушна к любым практикам. А тут меня просто разнесло. После практики была вселенская благодарность. Я делала похожую практику у другого психолога, но там было 0 эмоций, 0 результата.", "Мари"], ["В группе я две недели, делаю медитации ежедневно. Состояние стало меняться, начала ходить на свидания. Появился мужчина, который ежедневно отправляет букеты с записками. Такого никогда не было! Девушки спрашивают: что в тебе поменялось? Ты другая!", "Сюзанна"]], "ex": {"Д": [["Разбить кокон", "Медитация", "13 мин", "img/cov/em-6.webp"], ["Мастерство знакомств", "Урок", "1 ч 55 мин", "img/urok-masterstvo-znakomstv.webp"], ["Тонкости свиданий", "Урок", "1 ч 27 мин", "img/urok-tonkosti-svidaniy.webp"]]}}, "З": {"t": "Магия притяжения", "min": "32", "cov": "img/praktika-magiya-prityazheniya.webp", "h1": "Включи в себе притяжение", "when": "слушать вечером", "lead": "32 минуты медитации с моим голосом, и в тебе включается притяжение, на которое серьёзные мужчины сразу откликаются. В подарок 30 дней в моём клубе: практики и уроки под твой сценарий.", "note": "Девчата, вы не для того родились, чтобы годами ждать своего человека.", "rv": [["Помните, я писала про классного мужчину? Он всегда забирает меня от дома на машине и привозит обратно. Открывает любую дверь, держит зонт над моей головой, дарит цветы и подарки. В день рождения в самый час пик полтора часа ехал за мной на работу. Я в восторге от себя и своих изменений.", "Ирина"], ["Во время практик в мою жизнь пришёл мужчина. Я не собиралась в отношения, шла для себя. Но всё пошло не по плану. Месяц мы общались онлайн, а как только смог, он приехал в мой город, чтобы видеться со мной. И видно, как он действительно кайфует и светится.", "Ольга"], ["В группе я две недели, делаю медитации ежедневно. Состояние стало меняться, начала ходить на свидания. Появился мужчина, который ежедневно отправляет букеты с записками. Такого никогда не было! Девушки спрашивают: что в тебе поменялось? Ты другая!", "Сюзанна"]], "ex": {"З": [["Королева ночи", "Медитация", "17 мин", "img/cov/bog-1.webp"], ["Мастерство знакомств", "Урок", "1 ч 55 мин", "img/urok-masterstvo-znakomstv.webp"], ["Тонкости свиданий", "Урок", "1 ч 27 мин", "img/urok-tonkosti-svidaniy.webp"]]}}};const SCALES2=null;
+const BOT="https://t.me/zanovo_siyat_bot?start=test_odna";let VIEW="test";
+// Аналитика (docs/agents/test-odna.md, «Аналитика»): отметки шагов в land.js и ссылка в бота с практикой и сценарием.
+// В режимах «Разработка» отметки не шлём.
+const LAT={"А":"a","Б":"b","В":"v","Г":"g","Д":"d","З":"z"},BYL={};
+const mark=(k,m,raz)=>{if(DEMO||FORCE||VIEW==="prdev")return;if(raz){if(BYL[raz])return;BYL[raz]=1}try{window.landMark&&window.landMark(k,m)}catch(e){}};
+// Воронка бота — та же, что у лендинга с этой практикой: «Магия притяжения» → new_relationship (сайт «Новые отношения»),
+// «Возврат силы» → sayt_rasstavanie (сайт «Прожить расставание»). Сценарий — в метке после «__»: test_<сц>[_<метка ссылки>].
+const prak=k=>/притяж/i.test(PR[k].t)?"prityazhenie":"sila";
+const botUrl=()=>{const t=prak(CUR)==="prityazhenie"?"new_relationship":"sayt_rasstavanie",s=window.landSrc||"",m=("test_"+LAT[CUR]+(s?"_"+s:"")).slice(0,64-t.length-2);return "https://t.me/zanovo_siyat_bot?start="+t+"__"+m};
+document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest('a[data-cta="bot"]'))mark("t_bot",{sc:LAT[CUR],pr:prak(CUR)})},true);
+const ap=document.getElementById("ap"),apbar=document.getElementById("apbar"),wrap=document.querySelector(".wrap");
+const BACK=`<svg width="12" height="20" viewBox="0 0 12 20" aria-hidden="true"><path d="M10 2L2 10l8 8" fill="none" stroke="#E2B86B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const nav=(title,back,id)=>`<div class="nav">${back?`<button class="bk" id="${id}">${BACK}<span>${esc(back)}</span></button>`:"<span></span>"}<span class="nt">${esc(title)}</span><span></span></div>`;
+const setBar2=h=>{apbar.innerHTML=h?`<div class="glass">${h}</div>`:""};
+function openPr(k,mode){VIEW=mode;wrap.hidden=true;ap.hidden=false;practice(k);scrollTo(0,0)}
+function closePr(){ap.hidden=true;ap.innerHTML="";setBar2("");wrap.hidden=false;VIEW="test"}
+
+let i=-1,ans=[];
+const app=document.getElementById("app");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function welcome(){
+  app.innerHTML=`<div class="card hero"><div class="ph"><img src="img/dima.jpg" alt="Дима Костюков"></div><div class="kick">Тест Димы Костюкова</div>
+<h1>Почему я без отношений?</h1>
+<p>Перед тобой 25 утверждений о тебе и мужчинах. Отвечай так, как бывает на самом деле, правильных ответов здесь нет. В конце я расскажу, какой сценарий ты повторяешь.</p>
+<div class="facts"><span>25 утверждений</span><span>около 3 минут</span></div>
+<button class="btn" id="go">Начать</button></div>
+<button class="btn ghost" id="demo">Разработка: посмотреть прототип экрана результатов</button>
+<button class="btn ghost" id="list">Разработка: посмотреть все вопросы</button>
+<button class="btn ghost" id="all">Разработка: посмотреть все варианты результата</button>
+<button class="btn ghost" id="sales">Разработка: страница практики по сценариям</button>`;
+}
+const SCALES={f:{q:"Как часто так бывает?",o:["никогда","иногда","часто","почти всегда"]},a:{q:"Насколько ты согласна?",o:["нет","скорее нет","скорее да","да, это про меня"]},e:{q:"Было ли так в твоей жизни?",o:["ни разу","один раз","несколько раз","постоянно"]}};
+const NOTE={"7": "Ты отвечаешь честно. Продолжай так же, тогда результат будет точнее.", "12": "Половина позади. Картинка уже складывается, осталось 13 утверждений.", "20": "Ещё пять, и я расскажу, какой сценарий ты повторяешь."};let SHOW=-1;
+function question(){
+  const x=Q[i],p=ans[i],rx=SHOW===i&&x.r;mark("t_q",{n:i+1},"q"+(i+1));
+  app.innerHTML=`<div class="cnt">${i+1} из ${Q.length}</div><div class="bar"><i style="width:${i/Q.length*100}%"></i></div>
+${NOTE[i]?`<p class="pnote">${esc(NOTE[i])}</p>`:""}
+<div class="card"><div class="head"><p class="q">${esc(x.s)}</p><p class="tag">${SCALES[x.k].q}</p></div><div class="scale">${SCALES[x.k].o.map((s,k)=>`<button class="opt ${p===k?"pick":""}" data-o="${k}">${s}</button>`).join("")}</div>
+${rx?`<div class="dima rx"><img src="img/dima.jpg" alt=""><p><b>Дима:</b> ${esc(x.r)}</p></div>`:""}</div>
+${rx?`<button class="btn" id="nx">Дальше</button>`:""}
+${i>0?`<button class="skip" id="prev">← Назад</button>`:""}`;
+}
+let FORCE=null,DEMO=false,CUR="З";
+const OF={"А": {"h": "Тебе не нужно становиться слабее", "p": "Твоя сила никуда не денется. Задача в том, чтобы рядом с мужчиной ты могла расслабиться и перестать тащить всё на себе. Головой это не решается: пока внутри сидит привычка всё контролировать, ты снова и снова будешь брать всё на себя. Часто она тянется из детства, когда мама справлялась со всем сама. Поэтому начинаем с практики, которая работает с этим на уровне подсознания.", "items": [["Родительский узел", "Медитация", "38 мин", "Мягко распутать связь с родителями."], ["Женская инициация", "Медитация", "22 мин", "Раскрыть и принять свою женскую силу."], ["Влюбление и формирование чувств", "Урок", "1 ч 51 мин", "Как появляется чувство и рождается привязанность."], ["Тонкости свиданий", "Урок", "1 ч 27 мин", "Свидание глазами мужчины: что он замечает."]]}, "Б": {"h": "Тревогу не уговоришь", "p": "Ты и сама знаешь, что проверять, был ли он в сети, бессмысленно, но рука всё равно тянется к телефону. Так происходит потому, что тревога живёт в теле, и мысли о нём крутятся по кругу сами. Когда тело успокаивается, мысли тоже стихают, и рядом с мужчиной ты снова становишься собой.", "items": [["Возврат силы", "Медитация", "29 мин", "Собрать себя обратно и наполниться силой."], ["Диалог с душой", "Медитация", "11 мин", "Побыть с собой тепло, когда всё валится."], ["Интерес, игнор и знаки", "Урок", "14 мин", "Как понять, влюблён он или просто рядом."], ["Мир сошёл с ума, а не ты", "Урок", "20 мин", "Почему сейчас так трудно построить отношения."]]}, "В": {"h": "Любовь не нужно заслуживать", "p": "Привычка стараться ради любви обычно тянется из детства, когда любовь приходилось заслуживать. Головой ты можешь понимать, что так не должно быть, но внутри всё равно стараешься быть удобной. Такие вещи меняются через практику, когда ты внутри начинаешь чувствовать, что тебя можно любить и без стараний.", "items": [["Родительский узел", "Медитация", "38 мин", "Мягко распутать связь с родителями."], ["Голос отца", "Медитация", "48 мин", "Услышать поддержку отца внутри себя."], ["Влюбление и формирование чувств", "Урок", "1 ч 51 мин", "Как появляется чувство и рождается привязанность."], ["Типы мужчин", "Урок", "39 мин", "Кто способен на отношения, а кто будет тянуть силы."]]}, "Г": {"h": "Защита, которая мешает", "p": "После боли закрыться кажется самым надёжным. Но холод, который ты держишь для защиты, мужчина чувствует сразу, и нормальные проходят мимо. Пока старая обида сидит внутри, никакие советы не помогут подпустить человека ближе. Сначала её нужно отпустить, и с этого начинается практика.", "items": [["Я отпускаю", "Медитация", "11 мин", "Отпустить то, что держит и тянет вниз."], ["Комната теней", "Медитация", "43 мин", "Встретить свою тень и мягко её принять."], ["Типы мужчин", "Урок", "39 мин", "Кто способен на отношения, а кто будет тянуть силы."], ["Мастерство знакомств", "Урок", "1 ч 55 мин", "Анкета, переписка и выход на встречу по шагам."]]}, "Д": {"h": "Жизнь не начинается с мужчины", "p": "Пока ты ждёшь, что всё сложится само, дни похожи один на другой, и мужчине просто негде с тобой пересечься. Чтобы что-то поменялось, нужны силы и желание выйти из привычного круга. Практика возвращает тебе эту энергию, и действовать становится легче.", "items": [["Разбить кокон", "Медитация", "13 мин", "Найти решимость, когда стало тесно."], ["Магия притяжения", "Медитация", "32 мин", "Настроиться на притяжение желаемого."], ["Мастерство знакомств", "Урок", "1 ч 55 мин", "Анкета, переписка и выход на встречу по шагам."], ["Тонкости свиданий", "Урок", "1 ч 27 мин", "Свидание глазами мужчины: что он замечает."]]}, "З": {"h": "Осталось встретить своего", "p": "Внутри у тебя спокойно, и это лучшая основа. Теперь важно, где и как ты знакомишься и как ведёшь себя на первых встречах. Об этом мои уроки, а практики помогут сохранить это состояние.", "items": [["Магия притяжения", "Медитация", "32 мин", "Настроиться на притяжение желаемого."], ["Королева ночи", "Медитация", "17 мин", "Почувствовать себя королевой ночи."], ["Мастерство знакомств", "Урок", "1 ч 55 мин", "Анкета, переписка и выход на встречу по шагам."], ["Тонкости свиданий", "Урок", "1 ч 27 мин", "Свидание глазами мужчины: что он замечает."]]}};
+function result(){
+  const sc={};ORDER_T.forEach(t=>sc[t]=0);
+  Q.forEach((x,k)=>sc[x.t]+=ans[k]||0);
+  const hi={};ORDER_T.forEach(t=>hi[t]=0);Q.forEach((x,k)=>{if(ans[k]===3)hi[x.t]++});
+  const srt=ORDER_T.slice().sort((a,b)=>sc[b]-sc[a]||hi[b]-hi[a]);
+  const top=FORCE||(sc[srt[0]]<=5?"З":srt[0]);
+  CUR=top;const t=T[top];mark("t_result",{sc:LAT[top]},"result");
+  const ev=top==="З"?[]:Q.filter((x,k)=>x.t===top&&ans[k]>=2);
+  const others=top==="З"?[]:srt.filter(k=>k!==top&&sc[k]>=8).slice(0,2);
+  const side=others.length?`<h3>Как ты ещё проявляешься</h3>${others.map(k=>`<p class="side"><b>${esc(T[k][1])}:</b> ${esc(SIDE[k])}</p>`).join("")}`:"";
+  const sw=DEMO?`<div class="sw"><span>Разработка, показать сценарий:</span>${[...ORDER_T,"З"].map(k=>`<button class="chip ${k===top?"on":""}" data-f="${k}">${esc(T[k][1])}</button>`).join("")}</div>`:"";
+  app.innerHTML=sw+`<div class="card res"><div class="k">Твой сценарий: «${esc(t[1])}»</div>
+<h2>«${esc(t[0])}»</h2>
+${t.slice(2).map(ab=>`<p class="main">${esc(ab)}</p>`).join("")}
+${side}
+</div>
+<div class="card res step" style="margin-top:14px"><div class="k">Шаг 1</div><h2 class="h2s">Сначала посмотри это видео</h2>
+<p>В нём я рассказываю, что делать с твоим сценарием. Кнопка появится под видео.</p>
+<div class="vid real" id="vid"><video id="dv" src="img/video-primer.mp4" poster="img/video-primer-oblozhka.webp" playsinline webkit-playsinline preload="metadata"></video><button class="play" id="play" aria-label="Смотреть видео" hidden>▶</button><button class="snd" id="snd" hidden>🔊 Включить звук</button><div class="vbar"><i id="vprog"></i></div></div>
+</div>
+<button class="btn ghost" id="again">Пройти ещё раз</button>`;
+}
+function list(){
+  const KN={f:"частота",a:"согласие",e:"опыт"};
+  app.innerHTML=`<div class="card res"><div class="k">Разработка</div><h2 class="h2s">Все ${Q.length} утверждений в порядке показа</h2><p class="score">Справа сценарий, к которому относится утверждение. Под утверждением шкала ответов, они дают 0, 1, 2 или 3 балла.</p>
+<div class="ql">${Q.map((x,k)=>`<div class="qi"><span class="qn">${k+1}</span><div><p class="qs">${esc(x.s)}</p><p class="qo">${SCALES[x.k].q} ${SCALES[x.k].o.join(" / ")}</p>${x.r?`<p class="qo qr">Реплика Димы на ответы «часто» и сильнее: ${esc(x.r)}</p>`:""}${NOTE[k]?`<p class="qo qr">Перед этим утверждением строка: ${esc(NOTE[k])}</p>`:""}</div><span class="qt">${esc(T[x.t][1])}</span></div>`).join("")}</div></div><button class="btn" id="back">Назад к тесту</button>`;
+}
+function all(){
+  app.innerHTML=`<div class="card res"><div class="k">Все варианты результата</div><h2>5 сценариев и здоровый результат</h2><p class="score">На каждый сценарий 5 утверждений. Про поступки она отвечает «никогда / иногда / часто / почти всегда», про взгляды «нет / скорее нет / скорее да / да, это про меня», про прошлый опыт «ни разу / один раз / несколько раз / постоянно». Ответы дают 0, 1, 2 или 3 балла. Главный сценарий тот, у которого больше баллов, при равенстве выигрывает тот, где больше самых сильных ответов. Под текстом сценария идут сноски про сценарии, где набралось 8 баллов и больше. Если ни один сценарий не набрал больше 5 баллов, она получает здоровый результат.</p></div>`+
+  ORDER_T.map(k=>`<div class="card res" style="margin-top:14px"><div class="k">Твой сценарий: «${esc(T[k][1])}»</div><h2>«${esc(T[k][0])}»</h2><p class="main">${esc(T[k][2])}</p><p class="main">${esc(T[k][3])}</p><h3>Сноска, если этот сценарий второй или третий</h3><p class="side"><b>${esc(T[k][1])}:</b> ${esc(SIDE[k])}</p></div>`).join("")+
+  `<div class="card res" style="margin-top:14px"><div class="k">Здоровый результат</div><h2>«${esc(T["З"][0])}»</h2><p class="main">${esc(T["З"][2])}</p><p class="main">${esc(T["З"][3])}</p></div><button class="btn" id="back">Назад к тесту</button>`;
+}
+let VOBS=null;
+function vidSetup(gesture){
+  const v=document.getElementById("dv");if(!v)return;
+  const pl=document.getElementById("play"),sn=document.getElementById("snd"),pr=document.getElementById("vprog");
+  v.addEventListener("timeupdate",()=>{if(v.duration){pr.style.width=(v.currentTime/v.duration*100)+"%";if(v.currentTime>=v.duration/2)unlock()}});
+  v.addEventListener("ended",()=>{pl.hidden=false;sn.hidden=true;mark("t_video_end",{sc:LAT[CUR]},"video_end");unlock()});
+  v.addEventListener("pause",()=>{if(!v.ended)pl.hidden=false});
+  v.addEventListener("play",()=>{pl.hidden=true;if(!v._pr)mark("t_video",{sc:LAT[CUR]},"video")});
+  v.addEventListener("click",()=>{if(!v.paused){v.pause()}});
+  const go=()=>{v._pr=0;v.muted=false;v.play().catch(()=>{v.muted=true;sn.hidden=false;v.play().catch(()=>{pl.hidden=false})})};
+  if(gesture){v._pr=1;v.muted=false;const pp=v.play();if(pp)pp.then(()=>{if(v._pr){v.pause();v.currentTime=0;v._pr=0}}).catch(()=>{v._pr=0})}
+  if(VOBS)VOBS.disconnect();
+  VOBS=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>=.5){VOBS.disconnect();VOBS=null;go()}})},{threshold:[.5]});
+  VOBS.observe(v);
+}
+function unlock(){const v=document.getElementById("vid");if(v&&!document.getElementById("getp")){v.insertAdjacentHTML("afterend",`<button class="btn" id="getp" style="margin-top:14px">Получить практику</button>`)}}
+function practice(k){
+  const m=PR[k];const back=VIEW==="prdev"?"Тест":"Видео";mark("t_practice",{sc:LAT[k],pr:prak(k)},"practice");
+  const dev=VIEW==="prdev"?`<p class="gh" style="margin-top:16px">Разработка: показать сценарий</p><div class="chips">${[...ORDER_T,"З"].map(x=>`<button class="chip${x===k?" on":""}" data-p="${x}">${esc(T[x][1])}</button>`).join("")}</div>`:"";
+  ap.innerHTML=nav(m.t,back,VIEW==="prdev"?"apback0":"apback")+`<div class="page pad">${dev}
+<h2 class="t3" style="margin-top:${dev?8:16}px">${esc(m.h1)}</h2><p class="body">${esc(m.lead)}</p>
+<div class="player" aria-label="Практика «${esc(m.t)}», ${m.min} минут"><img class="pcov" src="${m.cov}" alt="Обложка практики «${esc(m.t)}» в приложении"><div class="pmeta"><b>${esc(m.t)}</b><span>Дима Костюков · ${m.min} мин · ${m.when}</span></div><div class="prog"><i></i></div><div class="ptime"><span>09:40</span><span>${m.min}:00</span></div><div class="pctl"><span>−15</span><span class="pplay"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M8 5l14 8-14 8z" fill="#120E0B"/></svg></span><span>+15</span></div></div>
+<p class="pcap"><b>«${esc(m.t)}»</b> · ${m.min} минут${m.min=="32"?"ы":""}. ${m.min=="32"?"Вечером":"Перед сном"} надень наушники и просто слушай, дальше я веду тебя сам.</p>
+<h2 class="t3">Что ты получаешь</h2>
+<p class="gh">Под твой сценарий</p><div class="grp"><div class="row it"><img src="${m.cov}" alt=""><div><b>${esc(m.t)}</b><span>Практика · ${m.min} мин</span></div></div>${m.ex[k].map(x=>`<div class="row it"><img src="${x[3]}" alt=""><div><b>${esc(x[0])}</b><span>${x[1]} · ${x[2]}</span></div></div>`).join("")}</div>
+<p class="gh">Клуб ПРАЙМ, 30 дней</p><div class="grp"><div class="row tall"><b>Все модули клуба</b><span>6 модулей, больше 35 практик и уроков.</span></div><div class="row tall"><b>Живые эфиры и чат</b><span>Каждое воскресенье в 11:00 МСК я выхожу в эфир. И чат с девчонками, которые прошли то же самое.</span></div></div>
+<h2 class="t3">Я мужчина и психолог</h2>
+<img class="dph" src="img/dima-portret-devushka.webp" alt="Дима Костюков" loading="lazy">
+<div class="facts f3" style="margin-top:0"><div><b>10 000+</b><span>участниц</span></div><div><b>1 000+</b><span>отзывов</span></div><div><b>10+ лет</b><span>опыта</span></div></div>
+<p class="body" style="margin-top:16px">Как мужчина объясню, кого выбирают мужчины и как понять, серьёзен он или нет. Как психолог помогу перестать выбирать не тех и открыться отношениям.</p>
+<p class="body">Жалеть тебя я не буду, от жалости только раскисаешь. Скажу как есть, иногда неприятно. И дам практики, после которых ты правда чувствуешь себя иначе.</p>
+<h2 class="t3">Что пишут девчонки</h2>
+<div class="rvs">${m.rv.map(r=>`<div class="rv"><p>${esc(r[0])}</p><span>${esc(r[1])}, участница клуба</span></div>`).join("")}</div>
+<p class="note2">${esc(m.note)}</p>
+<p class="foot c">Оплата и доступ в моём Телеграм-боте. Если за 7 дней не почувствуешь разницу, я верну деньги.</p></div>`;
+  setBar2(`<div class="buy"><div><b>990 ₽</b><span>Возврат денег 7 дней</span></div><a class="btn sm" href="${botUrl()}" data-cta="bot" target="_blank" rel="noopener">Получить</a></div>`);
+}
+
+function card(x){return `<div class="it"><i class="ic">${x[1]==="Урок"?`<svg width="14" height="14" viewBox="0 0 14 14"><path d="M4 2l8 5-8 5z" fill="#1a130c"/></svg>`:`<svg width="16" height="14" viewBox="0 0 16 14"><rect x="1" y="5" width="2.4" height="4" rx="1" fill="#1a130c"/><rect x="5" y="2" width="2.4" height="10" rx="1" fill="#1a130c"/><rect x="9" y="4" width="2.4" height="6" rx="1" fill="#1a130c"/><rect x="13" y="6" width="2.2" height="2" rx="1" fill="#1a130c"/></svg>`}</i><div><b>${esc(x[0])}</b><span>${x[1]} · ${x[2]}</span><p>${esc(x[3])}</p></div></div>`}
+function offer1(){const o=OF[CUR];
+  app.innerHTML=`<div class="cnt">Шаг 2 из 4</div><div class="card res"><div class="k">Твой сценарий: «${esc(T[CUR][1])}»</div><h2 class="h2s">${esc(o.h)}</h2>
+<p>${esc(o.p)}</p>
+<div class="start"><span>Начни с практики</span><b>«${esc(o.items[0][0])}»</b><p>${esc(o.items[0][2])} с моим голосом. Включаешь вечером в наушниках и просто слушаешь, дальше я веду сам.</p></div>
+<h3>Почему советы не работают</h3><p>Притяжение живёт в теле и в подсознании. Мужчина считывает твоё состояние за секунды, задолго до первых слов, и никакой совет тут не поможет.</p>
+<div class="myths"><div><s>«Твой человек сам найдётся»</s><p>А пока проходит ещё год, и ещё один.</p></div><div><s>«Просто выйди в люди»</s><p>Выходишь, а знакомятся опять не те.</p></div><div><s>«Сходи к психологу»</s><p>Хорошо, но это месяцы разговоров, а свидание у тебя в пятницу.</p></div></div>
+<p class="sign2">Когда ты становишься женщиной, к которой тянет, искать почти не приходится.</p>
+<button class="btn" id="o2">Что внутри</button></div>`;scrollTo(0,0)}
+function offer2(){const o=OF[CUR];
+  app.innerHTML=`<div class="cnt">Шаг 3 из 4</div><div class="card res"><div class="k">Что внутри</div><h2 class="h2s">Две практики и два урока под твой сценарий</h2>
+<div class="its">${o.items.map(card).join("")}</div>
+<h3>Всё это внутри моего клуба ПРАЙМ</h3><p>Вместе с ними ты получаешь 30 дней в клубе: 6 модулей, больше 35 практик и уроков, мои живые эфиры каждое воскресенье в 11:00 по Москве и чат с девчонками, которые прошли то же самое.</p>
+<p class="price">Всё это за 990 ₽</p><p class="muted">Дешевле одной встречи с психологом. Если за 7 дней разницы не будет, верну деньги, объяснять ничего не нужно.</p>
+<button class="btn" id="o3">Дальше</button></div>`;scrollTo(0,0)}
+function offer3(){
+  app.innerHTML=`<div class="cnt">Шаг 4 из 4</div><div class="card res"><div class="k">Что пишут девчонки из клуба</div><div class="revs"><div class="rev"><p>«Помните, я писала про классного мужчину? Он всегда забирает меня от дома на машине и привозит обратно. Открывает любую дверь, держит зонт над моей головой, дарит цветы и подарки. В день рождения в самый час пик полтора часа ехал за мной на работу. Я в восторге от себя и своих изменений.»</p><div class="who">Ирина · участница клуба</div></div><div class="rev"><p>«Во время практик в мою жизнь пришёл мужчина. Я не собиралась в отношения, шла для себя. Но всё пошло не по плану. Месяц мы общались онлайн, а как только смог, он приехал в мой город, чтобы видеться со мной. И видно, как он действительно кайфует и светится.»</p><div class="who">Ольга · участница клуба</div></div><div class="rev"><p>«В группе я две недели, делаю медитации ежедневно. Состояние стало меняться, начала ходить на свидания. Появился мужчина, который ежедневно отправляет букеты с записками. Такого никогда не было! Девушки спрашивают: что в тебе поменялось? Ты другая!»</p><div class="who">Сюзанна · участница клуба</div></div></div><p class="swipe">Листай →</p>
+<h3>Вопросы</h3><details class="fq"><summary>Я не умею медитировать</summary><p>И не надо. Надеваешь наушники и слушаешь, дальше я веду сам.</p></details><details class="fq"><summary>У меня нет времени</summary><p>Одна практика вечером, перед сном. Пропустила день, ничего страшного, продолжаешь со следующего.</p></details><details class="fq"><summary>Я пока не готова к отношениям</summary><p>Срочно кого-то искать и не нужно. Практика работает с твоим состоянием. Многие девчонки шли «для себя», а мужчины появлялись сами.</p></details><details class="fq"><summary>Я уже ходила к психологу</summary><p>Практика работает с телом и подсознанием, а мужчины считывают именно твоё состояние.</p></details><details class="fq"><summary>А если мне не подойдёт?</summary><p>Тогда я верну деньги. У тебя есть неделя, чтобы попробовать.</p></details>
+<h3>Два варианта</h3><div class="two"><div><b>Ничего не делать</b><p>Ещё год одна и гадать, что с тобой не так.</p></div><div class="on"><b>Начать сегодня</b><p>Вечером включить практику и почувствовать себя женщиной, к которой тянет.</p></div></div>
+<button class="btn" id="want">Выбираю себя · 990 ₽</button>
+<div id="conf" hidden><p class="cf">Оплата и доступ к практикам, урокам и клубу в моём Телеграм-боте. Нажми кнопку, и бот откроется.</p>
+<a class="btn tg" href="${botUrl()}" data-cta="bot" target="_blank" rel="noopener">Открыть бота в Телеграме</a></div>
+<p class="muted" style="text-align:center">Не почувствуешь разницу за 7 дней, верну деньги.</p></div>
+<button class="btn ghost" id="again">Пройти тест ещё раз</button>`;scrollTo(0,0)}
+function sales(k){CUR=k;offer1();const a=app.innerHTML;offer2();const b=app.innerHTML;offer3();const c=app.innerHTML.replace(/<button class="btn ghost" id="again">[^<]*<\/button>/,"");
+  const lab=n=>`<p class="slab">Экран ${n} из 4 после видео${n===2?" (меняется по сценарию)":n===3?" (меняется по сценарию)":" (общий для всех)"}</p>`;
+  app.innerHTML=`<div class="card res"><div class="k">Разработка</div><h2 class="h2s">Что она видит после видео</h2><p class="score">Выбери сценарий. Ниже три экрана подряд, так, как она их увидит по очереди.</p><div class="sw">${[...ORDER_T,"З"].map(x=>`<button class="chip ${x===k?"on":""}" data-s="${x}">${esc(T[x][1])}</button>`).join("")}</div></div>`+lab(2)+a.replace(/<div class="cnt">[^<]*<\/div>/,"")+lab(3)+b.replace(/<div class="cnt">[^<]*<\/div>/,"")+lab(4)+c.replace(/<div class="cnt">[^<]*<\/div>/,"")+`<button class="btn" id="back">Назад к тесту</button>`;scrollTo(0,0)}
+function render(){if(i<0)welcome();else if(i>=Q.length)result();else question();scrollTo(0,0)}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.id==="go"){i=0;mark("t_start",{},"start");render();return}
+  if(b.id==="list"){list();scrollTo(0,0);return}
+  if(b.id==="all"){all();scrollTo(0,0);return}
+  if(b.id==="sales"){openPr("А","prdev");return}
+  if(b.id==="getp"){mark("t_getp",{sc:LAT[CUR]},"getp");openPr(CUR,"practice");return}
+  if(b.id==="apback"){closePr();const v=document.getElementById("vid");if(v)v.scrollIntoView({block:"center"});return}
+  if(b.id==="apback0"){closePr();i=-1;DEMO=false;FORCE=null;render();return}
+  if(b.dataset.p){practice(b.dataset.p);scrollTo(0,0);return}
+    if(b.id==="back"){i=-1;render();return}
+  if(b.dataset.o!=null&&i>=0&&i<Q.length){ans[i]=+b.dataset.o;if(Q[i].r&&ans[i]>=2){SHOW=i;question();const d=document.querySelector(".rx");if(d)d.scrollIntoView({block:"nearest",behavior:"smooth"});return}SHOW=-1;if(i+1>=Q.length){i++;render();vidSetup(true);return}question();setTimeout(()=>{i++;render()},220);return}
+  if(b.id==="nx"){SHOW=-1;i++;render();if(i>=Q.length)vidSetup(true);return}
+  if(b.id==="prev"){SHOW=-1;i--;render();return}
+  if(b.id==="demo"){DEMO=true;FORCE="А";ans=Q.map(x=>x.t==="А"?3:x.t==="Б"?2:0);i=Q.length;render();vidSetup(true);return}
+  if(b.dataset.f){FORCE=b.dataset.f;const f=FORCE,o=f==="Б"?"В":"Б";ans=Q.map(x=>f==="З"?(x.t==="А"?1:0):x.t===f?3:x.t===o?2:0);result();scrollTo(0,0);vidSetup(true);return}
+  if(b.id==="o2"){mark("t_offer",{n:2},"o2");offer2();return}
+  if(b.id==="o3"){mark("t_offer",{n:3},"o3");offer3();return}
+  if(b.id==="play"){const v=document.getElementById("dv");if(v){if(v.ended)v.currentTime=0;v.muted=false;document.getElementById("snd").hidden=true;v.play()}return}
+  if(b.id==="snd"){const v=document.getElementById("dv");if(v){v.muted=false;v.currentTime=0;v.play()}b.hidden=true;return}
+  if(b.id==="want"){b.hidden=true;document.getElementById("conf").hidden=false;return}
+  if(b.id==="again"){for(const k in BYL)delete BYL[k];i=-1;ans=[];DEMO=false;FORCE=null;render();return}
+});
+render();
+}
+</script>
+<script>window.LAND_PAGE="test-odna"</script><script src="../../obshchee/land.js?v=6" defer></script></body></html>
