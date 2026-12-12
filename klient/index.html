@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow"><meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Почему я без отношений? Тест Димы Костюкова</title>
 <meta name="description" content="25 утверждений о тебе и мужчинах. В конце узнаешь, какой сценарий ты повторяешь.">
@@ -73,8 +74,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,
 .vid img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;opacity:.55;display:block}
 .play{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;border:0;background:var(--gold);color:#1a130c;font-size:28px;cursor:pointer;padding-left:6px}
 .vcap{position:absolute;left:14px;bottom:20px;font-size:14px;color:var(--ink)}
-.vid.real{aspect-ratio:4/5;max-height:72vh;width:auto;max-width:100%;margin-left:auto;margin-right:auto}
-.vid video{width:100%;height:100%;object-fit:cover;display:block}
+.vid.real{aspect-ratio:16/9;max-height:none;width:100%;max-width:100%;margin-left:auto;margin-right:auto}
+.vid video{width:100%;height:100%;object-fit:contain;display:block;background:#000}
 .snd{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);border:0;border-radius:999px;background:var(--gold);color:#1a130c;font-family:inherit;font-size:15px;font-weight:600;padding:10px 18px;cursor:pointer;white-space:nowrap}
 .vbar{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,255,255,.15)}.vbar i{display:block;height:100%;width:0;background:var(--gold)}
 .skip{background:none;border:0;color:var(--mut);font:inherit;font-size:13px;text-decoration:underline;margin-top:12px;cursor:pointer;padding:4px 0}
@@ -296,20 +297,16 @@ function all(){
   ORDER_T.map(k=>`<div class="card res" style="margin-top:14px"><div class="k">Твой сценарий: «${esc(T[k][1])}»</div><h2>«${esc(T[k][0])}»</h2>${T[k].slice(2).map(ab=>`<p class="main">${esc(ab)}</p>`).join("")}</div>`).join("")+
   `<div class="card res" style="margin-top:14px"><div class="k">Здоровый результат</div><h2>«${esc(T["З"][0])}»</h2>${T["З"].slice(2).map(ab=>`<p class="main">${esc(ab)}</p>`).join("")}</div><button class="btn" id="back">Назад к тесту</button>`;
 }
-let VOBS=null;
-function vidSetup(gesture){
+function vidSetup(){
   const v=document.getElementById("dv");if(!v)return;
   const pl=document.getElementById("play"),sn=document.getElementById("snd"),pr=document.getElementById("vprog");
+  pl.hidden=false;sn.hidden=true;
+  const pusk=()=>{if(v.ended)v.currentTime=0;v.muted=false;v.play().catch(()=>{v.muted=true;sn.hidden=false;v.play().catch(()=>{pl.hidden=false})})};
   v.addEventListener("timeupdate",()=>{if(v.duration){pr.style.width=(v.currentTime/v.duration*100)+"%";if(v.currentTime>=v.duration/2)unlock()}});
   v.addEventListener("ended",()=>{pl.hidden=false;sn.hidden=true;mark("t_video_end",{sc:LAT[CUR]},"video_end");unlock()});
   v.addEventListener("pause",()=>{if(!v.ended)pl.hidden=false});
-  v.addEventListener("play",()=>{pl.hidden=true;if(!v._pr)mark("t_video",{sc:LAT[CUR]},"video")});
-  v.addEventListener("click",()=>{if(!v.paused){v.pause()}});
-  const go=()=>{v._pr=0;v.muted=false;v.play().catch(()=>{v.muted=true;sn.hidden=false;v.play().catch(()=>{pl.hidden=false})})};
-  if(gesture){v._pr=1;v.muted=false;const pp=v.play();if(pp)pp.then(()=>{if(v._pr){v.pause();v.currentTime=0;v._pr=0}}).catch(()=>{v._pr=0})}
-  if(VOBS)VOBS.disconnect();
-  VOBS=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>=.5){VOBS.disconnect();VOBS=null;go()}})},{threshold:[.5]});
-  VOBS.observe(v);
+  v.addEventListener("play",()=>{pl.hidden=true;sn.hidden=true;mark("t_video",{sc:LAT[CUR]},"video")});
+  v.addEventListener("click",()=>{if(v.paused){pusk()}else{v.pause()}});
 }
 function unlock(){const v=document.getElementById("vid");if(v&&!document.getElementById("getp")){v.insertAdjacentHTML("afterend",`<button class="btn" id="getp" style="margin-top:14px">Получить практику</button>`)}}
 function practice(k){
@@ -373,11 +370,11 @@ document.addEventListener("click",e=>{
   if(b.id==="apback0"){closePr();i=-1;DEMO=false;FORCE=null;render();return}
   if(b.dataset.p){practice(b.dataset.p);scrollTo(0,0);return}
     if(b.id==="back"){i=-1;render();return}
-  if(b.dataset.o!=null&&i>=0&&i<Q.length){ans[i]=+b.dataset.o;if(Q[i].r&&ans[i]>=2){SHOW=i;question();const d=document.querySelector(".rx");if(d)d.scrollIntoView({block:"nearest",behavior:"smooth"});return}SHOW=-1;if(i+1>=Q.length){i++;render();vidSetup(true);return}question();setTimeout(()=>{i++;render()},220);return}
-  if(b.id==="nx"){SHOW=-1;i++;render();if(i>=Q.length)vidSetup(true);return}
+  if(b.dataset.o!=null&&i>=0&&i<Q.length){ans[i]=+b.dataset.o;if(Q[i].r&&ans[i]>=2){SHOW=i;question();const d=document.querySelector(".rx");if(d)d.scrollIntoView({block:"nearest",behavior:"smooth"});return}SHOW=-1;if(i+1>=Q.length){i++;render();vidSetup();return}question();setTimeout(()=>{i++;render()},220);return}
+  if(b.id==="nx"){SHOW=-1;i++;render();if(i>=Q.length)vidSetup();return}
   if(b.id==="prev"){SHOW=-1;i--;render();return}
-  if(b.id==="demo"){DEMO=true;FORCE="А";ans=Q.map(x=>x.t==="А"?3:x.t==="Б"?2:0);i=Q.length;render();vidSetup(true);return}
-  if(b.dataset.f){FORCE=b.dataset.f;const f=FORCE,o=f==="Б"?"В":"Б";ans=Q.map(x=>f==="З"?(x.t==="А"?1:0):x.t===f?3:x.t===o?2:0);result();scrollTo(0,0);vidSetup(true);return}
+  if(b.id==="demo"){DEMO=true;FORCE="А";ans=Q.map(x=>x.t==="А"?3:x.t==="Б"?2:0);i=Q.length;render();vidSetup();return}
+  if(b.dataset.f){FORCE=b.dataset.f;const f=FORCE,o=f==="Б"?"В":"Б";ans=Q.map(x=>f==="З"?(x.t==="А"?1:0):x.t===f?3:x.t===o?2:0);result();scrollTo(0,0);vidSetup();return}
   if(b.id==="o2"){mark("t_offer",{n:2},"o2");offer2();return}
   if(b.id==="o3"){mark("t_offer",{n:3},"o3");offer3();return}
   if(b.id==="play"){const v=document.getElementById("dv");if(v){if(v.ended)v.currentTime=0;v.muted=false;document.getElementById("snd").hidden=true;v.play()}return}
