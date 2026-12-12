@@ -76,6 +76,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,
 .vcap{position:absolute;left:14px;bottom:20px;font-size:14px;color:var(--ink)}
 .vid.real{aspect-ratio:16/9;max-height:none;width:100%;max-width:100%;margin-left:auto;margin-right:auto}
 .vid video{width:100%;height:100%;object-fit:contain;display:block;background:#000}
+.spin{position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:3px solid rgba(245,239,230,.22);border-top-color:var(--gold);animation:vspin .9s linear infinite;pointer-events:none}
+@keyframes vspin{to{transform:rotate(360deg)}}
 .snd{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);border:0;border-radius:999px;background:var(--gold);color:#1a130c;font-family:inherit;font-size:15px;font-weight:600;padding:10px 18px;cursor:pointer;white-space:nowrap}
 .vbar{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,255,255,.15)}.vbar i{display:block;height:100%;width:0;background:var(--gold)}
 .skip{background:none;border:0;color:var(--mut);font:inherit;font-size:13px;text-decoration:underline;margin-top:12px;cursor:pointer;padding:4px 0}
@@ -283,7 +285,7 @@ ${t.slice(2).map(ab=>`<p class="main">${esc(ab)}</p>`).join("")}
 </div>
 <div class="card res step" style="margin-top:14px"><div class="k">Шаг 1</div><h2 class="h2s">Сначала посмотри это видео</h2>
 <p>В нём я рассказываю, что делать с твоим сценарием. Кнопка появится под видео.</p>
-<div class="vid real" id="vid"><video id="dv" src="https://dimakostukov.com/test/odna/img/video-dima.mp4" poster="https://dimakostukov.com/test/odna/img/video-dima-oblozhka.webp" playsinline webkit-playsinline preload="metadata"></video><button class="play" id="play" aria-label="Смотреть видео" hidden>▶</button><button class="snd" id="snd" hidden>🔊 Включить звук</button><div class="vbar"><i id="vprog"></i></div></div>
+<div class="vid real" id="vid"><video id="dv" src="https://dimakostukov.com/test/odna/img/video-dima.mp4" poster="https://dimakostukov.com/test/odna/img/video-dima-oblozhka.webp" playsinline webkit-playsinline preload="metadata"></video><button class="play" id="play" aria-label="Смотреть видео" hidden>▶</button><button class="snd" id="snd" hidden>🔊 Включить звук</button><div class="spin" id="spin" hidden></div><div class="vbar"><i id="vprog"></i></div></div>
 </div>`;
 }
 function list(){
@@ -298,12 +300,19 @@ function all(){
 }
 function vidSetup(){
   const v=document.getElementById("dv");if(!v)return;
-  const pl=document.getElementById("play"),sn=document.getElementById("snd"),pr=document.getElementById("vprog");
-  pl.hidden=false;sn.hidden=true;
-  const pusk=()=>{if(v.ended)v.currentTime=0;v.muted=false;v.play().catch(()=>{v.muted=true;sn.hidden=false;v.play().catch(()=>{pl.hidden=false})})};
+  const pl=document.getElementById("play"),sn=document.getElementById("snd"),pr=document.getElementById("vprog"),sp=document.getElementById("spin");
+  pl.hidden=false;sn.hidden=true;sp.hidden=true;
+  const zhdyom=()=>{sp.hidden=false;pl.hidden=true};
+  const gotovo=()=>{sp.hidden=true};
+  const pusk=()=>{if(v.ended)v.currentTime=0;zhdyom();v.muted=false;v.play().catch(()=>{v.muted=true;sn.hidden=false;v.play().catch(()=>{gotovo();pl.hidden=false})})};
+  v.addEventListener("waiting",zhdyom);
+  v.addEventListener("stalled",()=>{if(!v.paused)zhdyom()});
+  v.addEventListener("playing",gotovo);
+  v.addEventListener("canplay",gotovo);
+  v.addEventListener("error",()=>{gotovo();pl.hidden=false});
   v.addEventListener("timeupdate",()=>{if(v.duration){pr.style.width=(v.currentTime/v.duration*100)+"%";if(v.currentTime>=v.duration/2)unlock()}});
-  v.addEventListener("ended",()=>{pl.hidden=false;sn.hidden=true;mark("t_video_end",{sc:LAT[CUR]},"video_end");unlock()});
-  v.addEventListener("pause",()=>{if(!v.ended)pl.hidden=false});
+  v.addEventListener("ended",()=>{gotovo();pl.hidden=false;sn.hidden=true;mark("t_video_end",{sc:LAT[CUR]},"video_end");unlock()});
+  v.addEventListener("pause",()=>{gotovo();if(!v.ended)pl.hidden=false});
   v.addEventListener("play",()=>{pl.hidden=true;sn.hidden=true;mark("t_video",{sc:LAT[CUR]},"video")});
   v.addEventListener("click",()=>{if(v.paused){pusk()}else{v.pause()}});
 }
